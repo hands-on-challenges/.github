@@ -14,7 +14,7 @@ Coleção de laboratórios práticos focados em fundamentos de sistemas de baixo
 | # | Data | Laboratório | Stack | Descrição |
 | :--- | :--- | :--- | :--- | :--- |
 | 001 | 2026-12-14 | [pktd: Memória, Binários ELF e Telemetria Linux](https://github.com/hands-on-challenges/is001-elf-linux-telemetry) | C, Python 3, GCC, Binutils, GDB, strace, Podman | Análise de layout de stack, endianness, mitigações ELF (NX, PIE, ASLR, Full RELRO, Stack Canary) e telemetria de transição W^X (`mmap` → `mprotect` → `munmap`). |
-
+| 002 | 2026-12-20 | [Memória Virtual, Hardening ELF e seccomp-bpf](https://github.com/hands-on-challenges/is002-virtual-memory-elf-hardeninig) | C, GCC, Binutils, strace, GDB, seccomp-bpf, Podman | Experimentos práticos sobre bloqueio NX, ciclo benigno W^X, medição de ASLR com `-no-pie` vs. `-fPIE -pie`, verificação de `GNU_RELRO`/`BIND_NOW` e `Stack Canary`, e filtro `seccomp-bpf` bloqueando `mprotect(..., PROT_EXEC)`. |
 
 ## Fluxo Padrão de Execução (Podman)
 
